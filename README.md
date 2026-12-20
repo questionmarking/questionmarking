@@ -7,7 +7,7 @@
 
 ---
 
-### ⚔️ YoRHa Units — 2B & A2
+### YoRHa Units — 2B & A2
 
 <table align="center" border="0">
   <tr>
