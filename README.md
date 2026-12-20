@@ -1,4 +1,4 @@
-<h1 align="center">⚔️ YORHA · 2B &amp; A2 ⚔️</h1>
+<h1 align="center"> YORHA · 2B &amp; A2 </h1>
 <p align="center"><sub>YoRHa No.2 Type B · YoRHa Type A No.2</sub></p>
 
 <p align="center">
