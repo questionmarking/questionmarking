@@ -1,9 +1,8 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1a1a1a&height=220&section=header&text=2B%20%26%20A2&fontSize=80&fontColor=d4c5a0&desc=YORHA%20%C2%B7%20No.2%20TYPE%20B%20%2F%20TYPE%20A%20No.2&descAlignY=72&descSize=16" width="100%" />
-</p>
+<h1 align="center">⚔️ YORHA · 2B &amp; A2 ⚔️</h1>
+<p align="center"><sub>YoRHa No.2 Type B · YoRHa Type A No.2</sub></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2800&pause=800&color=D4C5A0&center=true&vCenter=true&width=650&lines=%5B2B%5D+%22Glory+to+Mankind.%22;%5B2B%5D+%22Emotions+are+prohibited.%22;%5BA2%5D+%22I'll+destroy+everything.%22;%5B2B%5D+%22We+will+be+together%2C+forever.%22;%5BA2%5D+%22No+regrets.%22" alt="Quotes 2B & A2" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2800&pause=800&color=D4C5A0&center=true&vCenter=true&width=650&lines=%5B2B%5D+%22Glory+to+Mankind.%22;%5B2B%5D+%22Emotions+are+prohibited.%22;%5BA2%5D+%22I%27ll+destroy+everything.%22;%5B2B%5D+%22We+will+be+together%2C+forever.%22;%5BA2%5D+%22No+regrets.%22" alt="Quotes 2B & A2" />
 </p>
 
 ---
@@ -25,7 +24,7 @@
 
 ---
 
-### 📊 Unit Status Report // @questionmarking
+### Unit Status Report // @questionmarking
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=questionmarking&show_icons=true&bg_color=0a0a0a&title_color=d4c5a0&text_color=e8e6df&icon_color=d4c5a0&border_color=d4c5a0&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats" />
@@ -37,12 +36,12 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=questionmarking&bg_color=0a0a0a&color=d4c5a0&line=d4c5a0&point=e8e6df&area=true&area_color=d4c5a0&hide_border=false&border_color=d4c5a0" width="95%" alt="Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=questionmarking&theme=github_dark" width="95%" alt="Activity Overview" />
 </p>
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=d4c5a0" />
