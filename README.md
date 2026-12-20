@@ -1,16 +1,31 @@
-## Hi there 👋
+<!-- README.md -->
+<p align="center">
+  <img src="assets/banner.svg" alt="banner" width="100%" />
+</p>
 
-<!--
-**questionmarking/questionmarking** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="assets/quotes.svg" alt="quotes" width="70%" />
+</p>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="assets/profile-card.svg" alt="profile" width="60%" />
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" alt="divider" width="60%" />
+</p>
+
+<p align="center">
+  <img src="assets/stats.svg" alt="stats" width="55%" />
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" alt="divider" width="60%" />
+</p>
+
+<p align="center">
+  <em>"We're going to be together, forever."</em><br/>
+  <sub>— YoRHa No.2 Type B</sub>
+</p>
