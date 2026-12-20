@@ -1,3 +1,5 @@
+<img width="736" height="736" alt="a2 anime icon" src="https://github.com/user-attachments/assets/31965210-b3ed-46d4-8122-2634f97b7503" />
+<img width="736" height="736" alt="2Bphotodeclassemdr" src="https://github.com/user-attachments/assets/edbbca78-b81e-4bed-ac0d-bbfaf27ee0f6" />
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1a1a1a&height=220&section=header&text=2B&fontSize=90&fontColor=d4c5a0&desc=YORHA%20%C2%B7%20No.2%20%C2%B7%20TYPE%20B&descAlignY=72&descSize=16" width="100%" />
 </p>
@@ -13,11 +15,11 @@
 <table align="center" border="0">
   <tr>
     <td align="center" width="50%">
-      <img src="2b.jpg" width="320" alt="2B" /><br/>
+      <img src="https://github.com/user-attachments/assets/edbbca78-b81e-4bed-ac0d-bbfaf27ee0f6" width="320" alt="2B" /><br/>
       <sub><b>YoRHa No.2 Type B</b> — Battle Android</sub>
     </td>
     <td align="center" width="50%">
-      <img src="a2.jpg" width="320" alt="A2" /><br/>
+      <img src="https://github.com/user-attachments/assets/31965210-b3ed-46d4-8122-2634f97b7503" width="320" alt="A2" /><br/>
       <sub><b>YoRHa Type A No.2</b> — Attacker Android</sub>
     </td>
   </tr>
